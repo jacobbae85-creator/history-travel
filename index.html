@@ -316,7 +316,10 @@ st:[
 ['사라봉','하루의 끝, 사봉낙조','성산의 해돋이와 짝을 이루는 풍경이에요. 제주항 옆 낮은 오름에 오르면 해가 바다로 잠기고, 뒤로는 도시에 불이 하나둘 켜집니다. 제주 사람들이 매일 저녁 걷는 동네 공원이기도 해요.','','십경은 해가 뜨는 성산출일과 해가 지는 사봉낙조로 시작해요. 매계보다 앞선 시인 오태직도 이곳의 낙조를 노래했어요.','해 지기 30분 전에 팔각정에 도착하세요. 내려올 때는 흉년에 섬을 살린 김만덕을 기리는 모충사에 들러보세요.','상시 개방 · 무료 · 약 1시간','nak']]}
 ];
 
-const PH={'v-seongsan':['수국 너머로 보이는 성산일출봉','Basile Morin','CC BY-SA 4.0','Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg'],
+const PH={'f-guksu':['제주 고기국수','신동혁','CC0','Gogi-guksu.jpg'],
+'f-jari':['자리물회','Tong-Seob Kim','CC BY-SA 3.0','Korean_cuisine-Jeju-Jari_mulhoe-Sliced_raw_damselfish_with_spicy_sauce-01.jpg'],
+'f-bing':['무나물을 넣고 만 빙떡','Tong-Seob Kim','CC BY-SA 3.0','Korean_cuisine-Jeju_Island-Bingtteok-01.jpg'],
+'v-seongsan':['수국 너머로 보이는 성산일출봉','Basile Morin','CC BY-SA 4.0','Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg'],
 'v-jeongbang':['바다로 떨어지는 정방폭포','SpaceFox','CC BY 4.0','Jeongbang_loin_de_la_mer.jpg'],
 'v-yeongsil':['영실 탐방로에서 내려다본 풍경','Basile Morin','CC BY-SA 4.0','Wooden_staircase_along_Yeongsil_Trail_with_the_mountains_of_Hallasan_Park_Jeju_Island_South_Korea.jpg'],
 'v-sanbang':['굴이 있는 산방산','한국학중앙연구원','공공누리 제1유형','Encykorea-제주_산방산_암벽식물지대.jpg'],
@@ -325,7 +328,7 @@ const PH={'v-seongsan':['수국 너머로 보이는 성산일출봉','Basile Mor
 'v-igidae':['이기대 벼랑 너머로 보이는 오륙도','travel oriented','CC BY-SA 2.0','Igidae_View_2.png'],
 'chusa-1-peking':['북경의 서재에서 늙은 학자와 마주 앉은 조선 선비의 뒷모습','AI'],'chusa-2-seal':['밤에 횃불을 든 관원들이 들어서는 기와집 마당','AI'],'chusa-3-sea':['거친 바다를 건너 한라산 쪽으로 가는 작은 돛단배','AI'],'chusa-4-thorn':['가시 울타리에 둘러싸인 제주 초가','AI'],'chusa-5-letter':['초가 방바닥에 놓인 빈 편지지와 여름옷','AI'],'chusa-6-books':['눈길에 책 상자를 지고 초가로 올라가는 짐꾼','AI'],'chusa-7-tokyo':['탐조등이 비치는 도쿄 골목을 긴 상자를 안고 걷는 남자의 뒷모습','AI'],'jeju-samyang':['바닷가에 둥근 움집이 마당을 둘러싼 옛 마을','AI'],'jeju-hangpaduri':['흙 성벽 위의 병사들과 바다를 메운 배','AI'],samsung:['삼성혈','Ryuch','CC BY-SA 3.0','Three_sacred_holes_in_Jeju.JPG'],yong:['산방산에서 내려다본 용머리해안','Bernard Gagnon','CC0','Yongmeori_Coast.jpg'],dol:['대포주상절리 앞 돌하르방, 현대에 만든 것','Bernard Gagnon','CC0','Dol_Hareubangs_at_Daepo_Jusangjeolli_Cliff_01.jpg'],seongeup:['성읍민속마을','Trainholic','CC BY-SA 4.0','Seongeup_Historic_Village.jpg'],hangar:['알뜨르 비행장 격납고','Jjw','CC BY-SA 4.0','Aldreu_Japanese_underground_hangar_at_WWII_002.jpg'],pig:['제주 흑돼지','taozi1004','CC0','Jeju_Black_pig.jpg'],dive:['무명 물옷과 도구 전시','karendotcom127','CC BY 2.0','Korea-Jeju-Haenyeo-06.jpg'],oedol:['외돌개','Tool79','CC BY-SA 4.0','외돌개.jpg'],sehan:['세한도, 1844년','김정희','퍼블릭 도메인','Sehando_-_detail.jpg'],horse:['제주의 말과 망아지','KBCH','CC0','Jeju_horse_7.jpg']};
 const pic=k=>{const q=PH[k];return q[1]==='AI'?`<figure class="ph"><img src="ph/${k}.jpg" alt="${q[0]}" loading="lazy"><figcaption>AI로 그린 상상도</figcaption></figure>`:`<figure class="ph ${k}"><img src="ph/${k}.jpg" alt="${q[0]}" loading="lazy"><figcaption>${q[0]} · ${k==='sehan'||k==='sunjeol'?'그림':'사진'} ${q[1]}, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(q[3])}" target="_blank" rel="noopener">${q[2]}</a>, 일부 잘라냄</figcaption></figure>`};
-const SP={'성산일출봉':'v-seongsan','정방폭포':'v-jeongbang','영실기암':'v-yeongsil','산방굴사':'v-sanbang','삼양동 유적':'jeju-samyang','항파두리 항몽유적지':'jeju-hangpaduri','삼성혈':'samsung','외돌개':'oedol','용머리해안':'yong','제주 추사 유배지 · 추사관':'sehan','성읍민속마을':'seongeup','알뜨르 비행장':'hangar','해녀박물관':'dive','제주마 방목지':'horse'};
+const SP={'동문시장':'f-bing','국수문화거리':'f-guksu','보목포구':'f-jari','성산일출봉':'v-seongsan','정방폭포':'v-jeongbang','영실기암':'v-yeongsil','산방굴사':'v-sanbang','삼양동 유적':'jeju-samyang','항파두리 항몽유적지':'jeju-hangpaduri','삼성혈':'samsung','외돌개':'oedol','용머리해안':'yong','제주 추사 유배지 · 추사관':'sehan','성읍민속마을':'seongeup','알뜨르 비행장':'hangar','해녀박물관':'dive','제주마 방목지':'horse'};
 const W={'성산일출봉':['왜 일출봉이 됐을까요?','원래 이름은 그냥 성산이었어요. 시에 나온 성산출일이 널리 알려지며 일출봉이라는 이름이 붙었죠. 한학자들은 해가 진다는 낙조와 짝을 맞추려면 일출이 아니라 출일이 맞다고 해요.'],
 '정방폭포':['왜 냇물이 바다로 곧장 떨어질까요?','끈끈한 용암이 해안까지 두껍게 흘러와 멈추며 높은 벼랑이 됐어요. 그 위로 흐르던 냇물이 바다를 만나는 자리가 바로 벼랑 끝이라, 강 하구 대신 폭포가 생긴 거예요.'],
 '산방굴사':['왜 산방산에는 분화구가 없을까요?','제주의 오름은 대개 꼭대기가 움푹해요. 산방산의 용암은 끈끈해서 멀리 흐르지 못하고 솟은 자리에서 그대로 굳었어요. 그래서 그릇이 아니라 종 모양이 됐습니다.'],
