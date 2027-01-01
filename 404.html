@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>시대 여행 · 제주와 부산</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;gap:16px;padding:24px;text-align:center;background:#12343a;color:#f6f5ee;font:18px/1.6 sans-serif}a{color:#ff9a4d}</style></head>
+<body><p>이야기로 이동하고 있어요.</p><p><a id="go" href="/history-travel/">바로 열리지 않으면 여기를 누르세요</a></p>
+<script>
+// 메신저가 #을 %23으로 바꾸거나 주소 뒤에 글자를 붙여도 이야기로 보낸다
+let p=location.pathname;try{p=decodeURIComponent(p)}catch{}
+const m=p.replace(/^\/history-travel/,'').match(/^[\/#]*([a-z0-9]+)/);
+const to='/history-travel/'+(m?'#'+m[1]:location.hash);
+document.getElementById('go').href=to;location.replace(to);
+</script></body></html>
